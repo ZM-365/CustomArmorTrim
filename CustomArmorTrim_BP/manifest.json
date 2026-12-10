@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "",
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "name": "CustomArmorTrim Behavior Pack",
+        "uuid": "99548fbf-a722-49f3-bb1c-252f75dd21a8",
+        "version": [
+            0,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "d3fe5448-1ca8-4fd1-99c9-55c9c4995516",
+            "version": [
+                0,
+                0,
+                1
+            ]
+        }
+    ]
+}

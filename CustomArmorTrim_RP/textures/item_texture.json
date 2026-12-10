@@ -1,0 +1,150 @@
+{
+  "resource_pack_name": "CustomArmorTrim",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "custom_trim_black_helmet": {
+      "textures": "textures/items/custom_trim/black_helmet"
+    },
+    "custom_trim_icon_helmet_quartz": {
+      "textures": "textures/items/custom_trim/trim/helmet_quartz"
+    },
+    "custom_trim_icon_helmet_iron": {
+      "textures": "textures/items/custom_trim/trim/helmet_iron"
+    },
+    "custom_trim_icon_helmet_netherite": {
+      "textures": "textures/items/custom_trim/trim/helmet_netherite"
+    },
+    "custom_trim_icon_helmet_redstone": {
+      "textures": "textures/items/custom_trim/trim/helmet_redstone"
+    },
+    "custom_trim_icon_helmet_copper": {
+      "textures": "textures/items/custom_trim/trim/helmet_copper"
+    },
+    "custom_trim_icon_helmet_gold": {
+      "textures": "textures/items/custom_trim/trim/helmet_gold"
+    },
+    "custom_trim_icon_helmet_emerald": {
+      "textures": "textures/items/custom_trim/trim/helmet_emerald"
+    },
+    "custom_trim_icon_helmet_diamond": {
+      "textures": "textures/items/custom_trim/trim/helmet_diamond"
+    },
+    "custom_trim_icon_helmet_lapis": {
+      "textures": "textures/items/custom_trim/trim/helmet_lapis"
+    },
+    "custom_trim_icon_helmet_amethyst": {
+      "textures": "textures/items/custom_trim/trim/helmet_amethyst"
+    },
+    "custom_trim_icon_helmet_resin": {
+      "textures": "textures/items/custom_trim/trim/helmet_resin"
+    },
+    "custom_trim_black_chestplate": {
+      "textures": "textures/items/custom_trim/black_chestplate"
+    },
+    "custom_trim_icon_chestplate_quartz": {
+      "textures": "textures/items/custom_trim/trim/chestplate_quartz"
+    },
+    "custom_trim_icon_chestplate_iron": {
+      "textures": "textures/items/custom_trim/trim/chestplate_iron"
+    },
+    "custom_trim_icon_chestplate_netherite": {
+      "textures": "textures/items/custom_trim/trim/chestplate_netherite"
+    },
+    "custom_trim_icon_chestplate_redstone": {
+      "textures": "textures/items/custom_trim/trim/chestplate_redstone"
+    },
+    "custom_trim_icon_chestplate_copper": {
+      "textures": "textures/items/custom_trim/trim/chestplate_copper"
+    },
+    "custom_trim_icon_chestplate_gold": {
+      "textures": "textures/items/custom_trim/trim/chestplate_gold"
+    },
+    "custom_trim_icon_chestplate_emerald": {
+      "textures": "textures/items/custom_trim/trim/chestplate_emerald"
+    },
+    "custom_trim_icon_chestplate_diamond": {
+      "textures": "textures/items/custom_trim/trim/chestplate_diamond"
+    },
+    "custom_trim_icon_chestplate_lapis": {
+      "textures": "textures/items/custom_trim/trim/chestplate_lapis"
+    },
+    "custom_trim_icon_chestplate_amethyst": {
+      "textures": "textures/items/custom_trim/trim/chestplate_amethyst"
+    },
+    "custom_trim_icon_chestplate_resin": {
+      "textures": "textures/items/custom_trim/trim/chestplate_resin"
+    },
+    "custom_trim_black_leggings": {
+      "textures": "textures/items/custom_trim/black_leggings"
+    },
+    "custom_trim_icon_leggings_quartz": {
+      "textures": "textures/items/custom_trim/trim/leggings_quartz"
+    },
+    "custom_trim_icon_leggings_iron": {
+      "textures": "textures/items/custom_trim/trim/leggings_iron"
+    },
+    "custom_trim_icon_leggings_netherite": {
+      "textures": "textures/items/custom_trim/trim/leggings_netherite"
+    },
+    "custom_trim_icon_leggings_redstone": {
+      "textures": "textures/items/custom_trim/trim/leggings_redstone"
+    },
+    "custom_trim_icon_leggings_copper": {
+      "textures": "textures/items/custom_trim/trim/leggings_copper"
+    },
+    "custom_trim_icon_leggings_gold": {
+      "textures": "textures/items/custom_trim/trim/leggings_gold"
+    },
+    "custom_trim_icon_leggings_emerald": {
+      "textures": "textures/items/custom_trim/trim/leggings_emerald"
+    },
+    "custom_trim_icon_leggings_diamond": {
+      "textures": "textures/items/custom_trim/trim/leggings_diamond"
+    },
+    "custom_trim_icon_leggings_lapis": {
+      "textures": "textures/items/custom_trim/trim/leggings_lapis"
+    },
+    "custom_trim_icon_leggings_amethyst": {
+      "textures": "textures/items/custom_trim/trim/leggings_amethyst"
+    },
+    "custom_trim_icon_leggings_resin": {
+      "textures": "textures/items/custom_trim/trim/leggings_resin"
+    },
+    "custom_trim_black_boots": {
+      "textures": "textures/items/custom_trim/black_boots"
+    },
+    "custom_trim_icon_boots_quartz": {
+      "textures": "textures/items/custom_trim/trim/boots_quartz"
+    },
+    "custom_trim_icon_boots_iron": {
+      "textures": "textures/items/custom_trim/trim/boots_iron"
+    },
+    "custom_trim_icon_boots_netherite": {
+      "textures": "textures/items/custom_trim/trim/boots_netherite"
+    },
+    "custom_trim_icon_boots_redstone": {
+      "textures": "textures/items/custom_trim/trim/boots_redstone"
+    },
+    "custom_trim_icon_boots_copper": {
+      "textures": "textures/items/custom_trim/trim/boots_copper"
+    },
+    "custom_trim_icon_boots_gold": {
+      "textures": "textures/items/custom_trim/trim/boots_gold"
+    },
+    "custom_trim_icon_boots_emerald": {
+      "textures": "textures/items/custom_trim/trim/boots_emerald"
+    },
+    "custom_trim_icon_boots_diamond": {
+      "textures": "textures/items/custom_trim/trim/boots_diamond"
+    },
+    "custom_trim_icon_boots_lapis": {
+      "textures": "textures/items/custom_trim/trim/boots_lapis"
+    },
+    "custom_trim_icon_boots_amethyst": {
+      "textures": "textures/items/custom_trim/trim/boots_amethyst"
+    },
+    "custom_trim_icon_boots_resin": {
+      "textures": "textures/items/custom_trim/trim/boots_resin"
+    }
+  }
+}

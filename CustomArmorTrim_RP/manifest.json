@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "",
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "name": "CustomArmorTrim Resource Pack",
+        "uuid": "ece2a8c9-7a64-4c53-8896-75786f9a0381",
+        "version": [
+            0,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "49d06c29-d2ed-4ee4-bede-020513a512db",
+            "version": [
+                0,
+                0,
+                1
+            ]
+        }
+    ]
+}

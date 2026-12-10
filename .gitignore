@@ -1,0 +1,33 @@
+# Development and test packages
+*.zip
+test/
+tests/
+test_packages/
+test-package/
+test-packages/
+
+# Project notes and plans
+changelog.md
+agents.md
+AGENTS.md
+plan/
+plans/
+docs/plans/
+
+# AI tooling
+.ai/
+.claude/
+.codex/
+.cursor/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+DESIGN.md
